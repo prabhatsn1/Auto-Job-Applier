@@ -1,0 +1,66 @@
+                        Prabhat Soni
+
+                            Senior Software Engineer
+
+          prabhatsn3@gmail.com 9455811106 https://portfolio-psoni.vercel.app
+            github.com/prabhatsn3 Delhi, India linkedin.com/in/prabhatsn1
+
+Results-driven Software Engineer with expertise in full-stack development, cloud computing, and DevOps.
+Skilled in building scalable web applications using React, TypeScript, and Azure Function Apps. Strong
+background in SQL, automation, and Agile methodologies. Proven ability to collaborate with cross-functional
+teams to deliver high-performance solutions that meet client requirements.
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer                                                                06/2022 ­ Present
+Optum Global Solution                                                                         Noida, India
+
+  C· ollaborated with development and QA teams to design and implement scalable,        01/2022 ­ 03/2022
+  high-performance solutions that met client requirements.                                    Noida, India
+  ·Migrated legacy code to React, improving performance, scalability, and
+  maintainability while enhancing the user experience and reducing technical debt.       10/2021 ­ 12/2021
+                                                                                              Jhansi, India
+Intern
+Principal Global Services
+
+  ·Analyzed problems and worked with teams to develop solutions.
+  ·Participated in workshops and presentations related to projects to gain
+  knowledge.
+
+Teaching Assistant
+Coding Ninja
+
+  T· utored struggling students individually and in small groups to reinforce learning
+  concepts.
+
+EDUCATION
+
+B Tech / Computer Science and Engineering                                               07/2018 ­ 06/2022
+Bundelkhand Institute of Engineering & Technology(BIET) Jhansi                                Jhansi, India
+
+SKILLS
+
+React with Typescript          Full Stack Development           Python
+UI/UX
+Git, GitHub                    Debugging and                    SQL (MySQL, PostgreSQL,
+                               Troubleshooting                  SQLite)
+
+                               Azure Cloud                      React Native
+
+PROJECTS
+
+Google-Translator-Clone
+Developed a language translation application that replicates the core functionalities of Google Translator in
+Next.js 14 using Microsoft Azure, Clerk, MongoDB, Mongoose, OpenAI API
+
+Zoom 2.0 Clone
+Developed a Google Translator Clone mobile application in React Native with enhanced multimedia
+translation features using Clerk Auth, GetStream, Expo
+
+CERTIFICATES
+
+Ethical Hacking Training from  AZ-900: Microsoft Azure          C# Unity Game Developer 2D
+Udemy                          Fundamentals                     and 3D
+
+Python Training from Udemy
+
